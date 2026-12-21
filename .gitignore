@@ -1,0 +1,11 @@
+# 系统文件
+.DS_Store
+
+# 下载产物（ video 不入库）
+*.mp4
+*.part
+downloads/
+out/
+
+# 日志
+*.log
